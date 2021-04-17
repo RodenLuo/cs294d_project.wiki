@@ -18,7 +18,7 @@ Transformer-XL-Parallel2
 Transformer-XL-Parallel2_avg
 
 ```
-#params = 169947858
-#non emb params = 59906720
+#params = 164568658
+#non emb params = 54527520
 ```
 
