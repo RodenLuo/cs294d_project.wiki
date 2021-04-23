@@ -28,3 +28,13 @@ python train_parallel2.py...
 #non emb params = 54527520
 ```
 
+# Transformer-XL-ParallelM_dev_avg
+
+Train on kw60647, `parallelM_dev_avg-wt103/20210423-103320`, [mem_transformer_parallel_M_dev](https://github.com/RodenLuo/cs294d_project/blob/367ebcb2aa74181932fa3b46cb76fa86b8eacafc/mem_transformer_parallel_M_dev.py#L524)
+```
+bash run_wt103_baseM_dev.sh train --work_dir parallelM_dev_avg
+ python train_parallelM_dev.py ...
+
+#params = 183422098
+#non emb params = 73380960
+```
