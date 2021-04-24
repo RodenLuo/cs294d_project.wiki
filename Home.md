@@ -5,9 +5,16 @@ The number of parameters
 
 # Transformer-XL
 ```
+# base
 #params = 151107538
 #non emb params = 41066400
+
+# large
+#params = 285170506
+#non emb params = 245532672
 ```
+
+
 
 # Transformer-XL-Parallel2
 ```
