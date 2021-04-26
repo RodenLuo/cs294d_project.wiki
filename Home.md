@@ -45,3 +45,9 @@ bash run_wt103_baseM_dev.sh train --work_dir parallelM_dev_avg
 #params = 183422098
 #non emb params = 73380960
 ```
+
+# One M
+```
+#params = 169960978
+#non emb params = 59919840
+```
